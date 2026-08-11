@@ -1,0 +1,7 @@
+Complaint source: Quality notification
+Customer name: Harbor Medical (synthetic)
+Product name: Metformin tablets
+Product strength: 500 mg
+Batch / Lot Number: MET-26-008
+Complaint date: 2026-07-29
+Complaint description: A sample labelled 500 mg appears to contain tablets with the incorrect strength. Units are quarantined and no patient impact is known at this time.

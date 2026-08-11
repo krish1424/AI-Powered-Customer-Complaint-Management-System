@@ -1,0 +1,7 @@
+Complaint source: Distributor email
+Customer name: Silverline Healthcare (synthetic)
+Product name: Salbutamol API
+Product strength: Inhalation grade
+Batch / Lot Number: SAL-26-002
+Complaint date: 2026-08-02
+Complaint description: A visible foreign particle was reported in one container. The container is sealed and quarantined pending laboratory investigation. No adverse reaction was reported.

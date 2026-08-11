@@ -1,0 +1,3 @@
+# 5–10 minute demo
+
+Open Dashboard and show the metrics. Go to Log Complaint, upload `sample_data/broken_tablets.txt` (or paste it), and show extraction, editable fields, completeness, risk reasons, duplicate warning, root causes, CAPA, and summary. Save it, open Complaint Register, select the complaint number, and walk through Complaint Details: risk, completeness, duplicates, AI-suggested root causes, CAPA, and summary. Re-analyze, then ask the AI Complaint Copilot a question about the complaint. Repeat with `incorrect_label.txt` to show a different risk signal. Explain React → Redux → FastAPI → LangGraph → Groq → PostgreSQL, then show `/docs`, `.env.example`, `render.yaml`, and CI. Keep the sequence to 5–10 minutes.

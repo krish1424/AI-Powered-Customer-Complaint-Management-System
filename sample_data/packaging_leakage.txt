@@ -1,0 +1,7 @@
+Complaint source: Customer email
+Customer name: Apex Distribution (synthetic)
+Product name: Ceftriaxone FDF
+Product strength: 1 g vial
+Batch / Lot Number: CEF-26-021
+Complaint date: 2026-07-25
+Complaint description: Three cartons showed liquid leakage around the vial closure on receipt. Outer shipping packaging was wet. Please investigate packaging integrity and transportation conditions.

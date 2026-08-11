@@ -1,0 +1,7 @@
+Complaint source: Distributor email
+Customer name: Northstar Pharma (synthetic)
+Product name: Amoxicillin FDF
+Product strength: 250 mg capsules
+Batch / Lot Number: FDF-26-044
+Complaint date: 2026-07-22
+Complaint description: Outer cartons appear to show an incorrect strength of 500 mg while the blister is marked 250 mg. Units are quarantined pending quality review.

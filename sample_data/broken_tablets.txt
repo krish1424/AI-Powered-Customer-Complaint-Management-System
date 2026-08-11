@@ -1,0 +1,8 @@
+Complaint source: Customer email
+Customer name: Meridian Labs (synthetic)
+Product name: Paracetamol API
+Product strength: 500 mg
+Batch / Lot Number: API-24-017
+Complaint date: 2026-07-18
+Quantity affected: 24 tablets
+Complaint description: Several tablets were received broken inside the blister. No adverse reaction was reported. Please investigate packaging and transport handling.
